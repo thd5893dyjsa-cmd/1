@@ -1,13 +1,13 @@
 {
   "package": "smartkeyboard.pro.limited",
   "channel": "limited",
-  "versionCode": 1,
-  "versionName": "23.0",
+  "versionCode": 60,
+  "versionName": "24.0",
   "message": "تحديث جديد للوحة متاح الآن.",
-  "url32": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v23.0-limited-r58/Comprehensive.AI-23.0-32bit-LIMITED-KEYS.apk",
-  "url64": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v23.0-limited-r58/Comprehensive.AI-23.0-64bit-LIMITED-KEYS.apk",
-  "sha256_32": "e7dec434517614544a3e1e25b6e72fac53eff9a543af791e03d97be305cfd05a",
-  "sha256_64": "e7dec434517614544a3e1e25b6e72fac53eff9a543af791e03d97be305cfd05a",
-  "bytes32": 33989857,
-  "bytes64": 33989857
+  "url32": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v24.0-limited-r60/Comprehensive.AI-24.0-32bit-LIMITED-KEYS.apk",
+  "url64": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v24.0-limited-r60/Comprehensive.AI-24.0-64bit-LIMITED-KEYS.apk",
+  "sha256_32": "c8bb708acc384fb284b6c1704ad1a23acfd181e277d99cf44adf8e5d80139b60",
+  "sha256_64": "c8bb708acc384fb284b6c1704ad1a23acfd181e277d99cf44adf8e5d80139b60",
+  "bytes32": 64005552,
+  "bytes64": 64005552
 }
