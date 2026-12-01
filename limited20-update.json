@@ -1,13 +1,13 @@
 {
-    "package": "smartkeyboard.pro.limited",
-    "channel": "limited",
-    "versionCode": 79,
-    "versionName": "27.0",
-    "message": "تحديث جديد للتطبيق متاح الآن.",
-    "url32": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v27.0-vc79-limited/AI.assistant-27.0-32bit-LIMITED-KEYS.apk",
-    "url64": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v27.0-vc79-limited/AI.assistant-27.0-64bit-LIMITED-KEYS.apk",
-    "sha256_32": "5225be22bd4c7ea751aaa248fc55611d9d4d578e180ac091848ab72b950f7577",
-    "sha256_64": "5225be22bd4c7ea751aaa248fc55611d9d4d578e180ac091848ab72b950f7577",
-    "bytes32": 53499428,
-    "bytes64": 53499428
+  "package": "smartkeyboard.pro.limited",
+  "channel": "limited",
+  "versionCode": 79,
+  "versionName": "27.0",
+  "message": "تحديث جديد للتطبيق متاح الآن.",
+  "url32": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v27.0-vc79-limited/Comprehensive.AI-27.0-32bit-LIMITED-KEYS.apk",
+  "url64": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v27.0-vc79-limited/Comprehensive.AI-27.0-64bit-LIMITED-KEYS.apk",
+  "sha256_32": "5225be22bd4c7ea751aaa248fc55611d9d4d578e180ac091848ab72b950f7577",
+  "sha256_64": "5225be22bd4c7ea751aaa248fc55611d9d4d578e180ac091848ab72b950f7577",
+  "bytes32": 53499428,
+  "bytes64": 53499428
 }
