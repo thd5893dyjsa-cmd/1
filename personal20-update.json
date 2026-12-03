@@ -1,13 +1,1 @@
-{
-  "package": "smartkeyboard.pro.personal",
-  "channel": "personal",
-  "versionCode": 82,
-  "versionName": "28.2",
-  "message": "تحديث جديد للوحة متاح الآن.",
-  "url32": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v28.2-vc82-personal/Comprehensive.AI-28.2-32bit-PERSONAL-KEYS.apk",
-  "url64": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v28.2-vc82-personal/Comprehensive.AI-28.2-64bit-PERSONAL-KEYS.apk",
-  "sha256_32": "93e83a1473b44f05d194839888c14817c9828d50c1d619a389c24d70933aa58e",
-  "sha256_64": "93e83a1473b44f05d194839888c14817c9828d50c1d619a389c24d70933aa58e",
-  "bytes32": 15128091,
-  "bytes64": 15128091
-}
+{"versionCode":81,"versionName":"28.1","message":"تحديث جديد للوحة متاح الآن.","urls":["https://github.com/thd5893dyjsa-cmd/1/releases/download/v28.1-vc81-personal/Comprehensive.AI-28.1-32bit-PERSONAL-KEYS.apk","https://github.com/thd5893dyjsa-cmd/1/releases/download/v28.1-vc81-personal/Comprehensive.AI-28.1-64bit-PERSONAL-KEYS.apk"],"sha256":"b3f4a5678d678005d2d7ff4cd929ce11f15118a1ff0b25c4e0a1a0eb8eb75720","bytes":53105135}
