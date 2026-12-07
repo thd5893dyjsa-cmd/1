@@ -1,13 +1,1 @@
-{
-  "package": "com.noor.radio",
-  "channel": "radio",
-  "versionCode": 5,
-  "versionName": "4.0",
-  "message": "",
-  "url32": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v4.0-vc5-radio/diverse-radio-v4.0-vc5.apk",
-  "url64": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v4.0-vc5-radio/diverse-radio-v4.0-vc5.apk",
-  "sha256_32": "86f8594d99b6c4a3e32dde4337d67941d0a1ac2bb11f9f9b0126a7532c29ca33",
-  "sha256_64": "86f8594d99b6c4a3e32dde4337d67941d0a1ac2bb11f9f9b0126a7532c29ca33",
-  "bytes32": 111513,
-  "bytes64": 111513
-}
+{"package":"com.noor.radio","channel":"radio","versionCode":6,"versionName":"4.0","message":"","url32":"https://github.com/thd5893dyjsa-cmd/1/releases/download/v4.0-vc6-radio/diverse-radio-v4.0-vc6.apk","url64":"https://github.com/thd5893dyjsa-cmd/1/releases/download/v4.0-vc6-radio/diverse-radio-v4.0-vc6.apk","sha256_32":"20824e7b0b63548424dac9cfadced7321b1a95284de331dc3f1d0983fa96b43c","sha256_64":"20824e7b0b63548424dac9cfadced7321b1a95284de331dc3f1d0983fa96b43c","bytes32":111513,"bytes64":111513}
