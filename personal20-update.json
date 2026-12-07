@@ -1,13 +1,13 @@
 {
   "package": "smartkeyboard.pro.personal",
   "channel": "personal",
-  "versionCode": 110,
+  "versionCode": 111,
   "versionName": "29.0",
   "message": "",
-  "url32": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v29.0-vc110-personal/Comprehensive.AI-29.0-32bit-PERSONAL-KEYS.apk",
-  "url64": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v29.0-vc110-personal/Comprehensive.AI-29.0-64bit-PERSONAL-KEYS.apk",
-  "sha256_32": "562098940484da063aeb068c663b5cb6b94d184d1b12ce57ab3946958a8272e1",
-  "sha256_64": "562098940484da063aeb068c663b5cb6b94d184d1b12ce57ab3946958a8272e1",
+  "url32": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v29.0-vc111-personal/Comprehensive.AI-29.0-32bit-PERSONAL-KEYS.apk",
+  "url64": "https://github.com/thd5893dyjsa-cmd/1/releases/download/v29.0-vc111-personal/Comprehensive.AI-29.0-64bit-PERSONAL-KEYS.apk",
+  "sha256_32": "fc8fcbc95820a2c17169d3e983ea83add2ab983aff062ffd9ca3138bac7fa09e",
+  "sha256_64": "fc8fcbc95820a2c17169d3e983ea83add2ab983aff062ffd9ca3138bac7fa09e",
   "bytes32": 81544288,
   "bytes64": 81544288
 }
