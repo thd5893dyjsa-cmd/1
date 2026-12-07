@@ -3,7 +3,7 @@
  "package": "smartkeyboard.pro.personal",
  "target": "personal20-gate",
  "versionCode": 25,
- "revision": 1,
+ "revision": 2,
  "paused": false,
  "notice": "temporary",
  "stopMessage": ""
