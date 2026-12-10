@@ -4,7 +4,5 @@
     "https://ai-gateway.kilo.ai/api/v1/chat/completions|kilo-auto/free",
     "https://text.pollinations.ai/openai|openai-fast"
   ],
-  "note": "Remote configuration for the dictation path. engine: \"whisper\" uses the recorder chain with Whisper auto-detect (no language field), \"google\" restores the Google recogniser. mixed: true keeps the transcription request language-free so English words survive. system: the instruction text. models: endpoint|model, tried in order. The APK carries the same values as a fallback.",
-  "engine": "whisper",
-  "mixed": true
+  "note": "Remote configuration for the dictation path. system = the instruction text; models = endpoint|model, tried in order. The APK carries the same values as a fallback."
 }
