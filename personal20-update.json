@@ -2,12 +2,12 @@
   "package": "smartkeyboard.pro.personal",
   "channel": "personal",
   "versionCode": 156,
-  "versionName": "30.0",
+  "versionName": "31.0",
   "message": "",
   "url32": "https://github.com/thd5893dyjsa-cmd/1/releases/download/156/Comprehensive.AI-30.0-64bit-PERSONAL-KEYS.apk",
   "url64": "https://github.com/thd5893dyjsa-cmd/1/releases/download/156/Comprehensive.AI-30.0-64bit-PERSONAL-KEYS.apk",
-  "sha256_32": "d21df59b4c0f74cd8ca3693a7c0dde6edde8a8fa33feb4cb7c2baab289ae271e",
-  "sha256_64": "d21df59b4c0f74cd8ca3693a7c0dde6edde8a8fa33feb4cb7c2baab289ae271e",
-  "bytes32": 61797724,
-  "bytes64": 61797724
+  "sha256_32": "f49ddafa42a2810ef1289fc8f94540b0fcb6f05ebbe0a42b3b51e067936f10bb",
+  "sha256_64": "f49ddafa42a2810ef1289fc8f94540b0fcb6f05ebbe0a42b3b51e067936f10bb",
+  "bytes32": 61806058,
+  "bytes64": 61806058
 }
